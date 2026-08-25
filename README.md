@@ -129,15 +129,15 @@ A: Filings appear on EDGAR within minutes of submission. This actor queries the 
 
 ## Related tools by George
 
-- [LinkedIn Employee Scraper](https://apify.com/george.the.developer/linkedin-company-employees-scraper) — Extract employee data for investment research
-- [Google News Monitor](https://apify.com/george.the.developer/google-news-monitor) — Track company news alongside filings
-- [OFAC Sanctions Screener](https://apify.com/george.the.developer/ofac-sanctions-screener) — Compliance screening for entities
-- [Company Enrichment API](https://apify.com/george.the.developer/company-enrichment-api) — Enrich company data from domains
-- [Entity OSINT Enricher](https://apify.com/george.the.developer/entity-osint-enricher) — Deep company intelligence
+- [LinkedIn Employee Scraper](https://apify.com/george.the.developer/linkedin-company-employees-scraper?fpr=bbquoh) — Extract employee data for investment research
+- [Google News Monitor](https://apify.com/george.the.developer/google-news-monitor?fpr=bbquoh) — Track company news alongside filings
+- [OFAC Sanctions Screener](https://apify.com/george.the.developer/ofac-sanctions-screener?fpr=bbquoh) — Compliance screening for entities
+- [Company Enrichment API](https://apify.com/george.the.developer/company-enrichment-api?fpr=bbquoh) — Enrich company data from domains
+- [Entity OSINT Enricher](https://apify.com/george.the.developer/entity-osint-enricher?fpr=bbquoh) — Deep company intelligence
 
 ## Support
 
 Found a bug or have a feature request? Reach out:
 - GitHub: [github.com/the-ai-entrepreneur-ai-hub](https://github.com/the-ai-entrepreneur-ai-hub)
 - X/Twitter: [@ai_in_it](https://x.com/ai_in_it)
-- Apify Store: [george.the.developer](https://apify.com/george.the.developer)
+- Apify Store: [george.the.developer](https://apify.com/george.the.developer?fpr=bbquoh)
